@@ -1,0 +1,170 @@
+[
+  {
+    "ContainingType": "KT_APP.Controllers.AuthController",
+    "Method": "AcknowledgePrivacyPolicy",
+    "RelativePath": "api/Auth/acknowledge-privacy",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "KT_Entities.DTO.PrivacyAckDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KT_APP.Controllers.AuthController",
+    "Method": "ResendOtp",
+    "RelativePath": "api/Auth/resend-otp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "KT_Entities.DTO.ResendOtpDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KT_APP.Controllers.AuthController",
+    "Method": "SaveBasicInfo",
+    "RelativePath": "api/Auth/save-basic-info",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "KT_Entities.DTO.BasicInfoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KT_APP.Controllers.AuthController",
+    "Method": "SetBiometricPreference",
+    "RelativePath": "api/Auth/set-biometric",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "KT_Entities.DTO.BiometricDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KT_APP.Controllers.AuthController",
+    "Method": "SetPin",
+    "RelativePath": "api/Auth/set-pin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "KT_Entities.DTO.SetPinDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KT_APP.Controllers.AuthController",
+    "Method": "SignIn",
+    "RelativePath": "api/Auth/signin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "KT_Entities.DTO.SignInDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KT_APP.Controllers.AuthController",
+    "Method": "VerifyEmailOtp",
+    "RelativePath": "api/Auth/verify-email-otp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "KT_Entities.DTO.OtpEmailVerficationDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KT_APP.Controllers.AuthController",
+    "Method": "VerifyMobileOtp",
+    "RelativePath": "api/Auth/verify-mobile-otp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "KT_Entities.DTO.OtpMobileVerficationDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KT_APP.Controllers.CommonController",
+    "Method": "GetPhoneCodes",
+    "RelativePath": "api/Common/phone-codes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KT_APP.Controllers.CommonController",
+    "Method": "GetPolicies",
+    "RelativePath": "api/Common/policies",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KT_APP.Controllers.DashboardController",
+    "Method": "GetFinancing",
+    "RelativePath": "api/Dashboard/financing",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KT_APP.Controllers.DashboardController",
+    "Method": "GetPrizes",
+    "RelativePath": "api/Dashboard/prizes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

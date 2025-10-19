@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\CBT Assignment\\KTAPP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB827F43-DA33-4F27-ADF7-228811C61C9F}|KT.DAL\\KT.DAL.csproj|f:\\cbt assignment\\ktapp\\kt.dal\\ktdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB827F43-DA33-4F27-ADF7-228811C61C9F}|KT.DAL\\KT.DAL.csproj|solutionrelative:kt.dal\\ktdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5467E70F-74D0-4E51-9D05-8D6762B12581}|KTAPP\\KT.API.csproj|f:\\cbt assignment\\ktapp\\ktapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5467E70F-74D0-4E51-9D05-8D6762B12581}|KTAPP\\KT.API.csproj|solutionrelative:ktapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB827F43-DA33-4F27-ADF7-228811C61C9F}|KT.DAL\\KT.DAL.csproj|f:\\cbt assignment\\ktapp\\kt.dal\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB827F43-DA33-4F27-ADF7-228811C61C9F}|KT.DAL\\KT.DAL.csproj|solutionrelative:kt.dal\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0E85BB-D933-4EB3-BB26-80E5C02BB914}|KT.Service\\KT.Service.csproj|f:\\cbt assignment\\ktapp\\kt.service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0E85BB-D933-4EB3-BB26-80E5C02BB914}|KT.Service\\KT.Service.csproj|solutionrelative:kt.service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0E85BB-D933-4EB3-BB26-80E5C02BB914}|KT.Service\\KT.Service.csproj|f:\\cbt assignment\\ktapp\\kt.service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0E85BB-D933-4EB3-BB26-80E5C02BB914}|KT.Service\\KT.Service.csproj|solutionrelative:kt.service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB827F43-DA33-4F27-ADF7-228811C61C9F}|KT.DAL\\KT.DAL.csproj|f:\\cbt assignment\\ktapp\\kt.dal\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB827F43-DA33-4F27-ADF7-228811C61C9F}|KT.DAL\\KT.DAL.csproj|solutionrelative:kt.dal\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\CBT Assignment\\KT_APP\\KT_APP\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\CBT Assignment\\KT_APP\\KT_APP\\Controllers\\DashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\CBT Assignment\\KT_APP\\KT_APP\\Controllers\\CommonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\CBT Assignment\\KT_APP\\KT_APP\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 24,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:156:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:157:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:160:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:161:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:162:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:163:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:164:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:165:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:166:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:170:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:171:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "F:\\CBT Assignment\\KTAPP\\KT.Service\\IUserService.cs",
+              "RelativeDocumentMoniker": "KT.Service\\IUserService.cs",
+              "ToolTip": "F:\\CBT Assignment\\KTAPP\\KT.Service\\IUserService.cs",
+              "RelativeToolTip": "KT.Service\\IUserService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T06:33:09.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "F:\\CBT Assignment\\KTAPP\\KTAPP\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "KTAPP\\Controllers\\AuthController.cs",
+              "ToolTip": "F:\\CBT Assignment\\KTAPP\\KTAPP\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "KTAPP\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T06:15:48.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KTDbContext.cs",
+              "DocumentMoniker": "F:\\CBT Assignment\\KTAPP\\KT.DAL\\KTDbContext.cs",
+              "RelativeDocumentMoniker": "KT.DAL\\KTDbContext.cs",
+              "ToolTip": "F:\\CBT Assignment\\KTAPP\\KT.DAL\\KTDbContext.cs",
+              "RelativeToolTip": "KT.DAL\\KTDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T05:30:35.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "F:\\CBT Assignment\\KTAPP\\KT.DAL\\IRepository.cs",
+              "RelativeDocumentMoniker": "KT.DAL\\IRepository.cs",
+              "ToolTip": "F:\\CBT Assignment\\KTAPP\\KT.DAL\\IRepository.cs",
+              "RelativeToolTip": "KT.DAL\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T05:29:20.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "F:\\CBT Assignment\\KTAPP\\KT.DAL\\Repository.cs",
+              "RelativeDocumentMoniker": "KT.DAL\\Repository.cs",
+              "ToolTip": "F:\\CBT Assignment\\KTAPP\\KT.DAL\\Repository.cs",
+              "RelativeToolTip": "KT.DAL\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T05:28:15.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\CBT Assignment\\KT_APP\\KT_APP\\Program.cs",
+              "RelativeDocumentMoniker": "..\\KT_APP\\KT_APP\\Program.cs",
+              "ToolTip": "F:\\CBT Assignment\\KT_APP\\KT_APP\\Program.cs",
+              "RelativeToolTip": "..\\KT_APP\\KT_APP\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T05:18:06.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "F:\\CBT Assignment\\KTAPP\\KT.Service\\UserService.cs",
+              "RelativeDocumentMoniker": "KT.Service\\UserService.cs",
+              "ToolTip": "F:\\CBT Assignment\\KTAPP\\KT.Service\\UserService.cs",
+              "RelativeToolTip": "KT.Service\\UserService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T05:16:20.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "F:\\CBT Assignment\\KT_APP\\KT_APP\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "..\\KT_APP\\KT_APP\\Controllers\\DashboardController.cs",
+              "ToolTip": "F:\\CBT Assignment\\KT_APP\\KT_APP\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "..\\KT_APP\\KT_APP\\Controllers\\DashboardController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T17:31:07.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CommonController.cs",
+              "DocumentMoniker": "F:\\CBT Assignment\\KT_APP\\KT_APP\\Controllers\\CommonController.cs",
+              "RelativeDocumentMoniker": "..\\KT_APP\\KT_APP\\Controllers\\CommonController.cs",
+              "ToolTip": "F:\\CBT Assignment\\KT_APP\\KT_APP\\Controllers\\CommonController.cs",
+              "RelativeToolTip": "..\\KT_APP\\KT_APP\\Controllers\\CommonController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T17:30:59.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "F:\\CBT Assignment\\KT_APP\\KT_APP\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "..\\KT_APP\\KT_APP\\Controllers\\AuthController.cs",
+              "ToolTip": "F:\\CBT Assignment\\KT_APP\\KT_APP\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "..\\KT_APP\\KT_APP\\Controllers\\AuthController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T14:53:58.718Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 297,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 297,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:153:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:158:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:159:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:162:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

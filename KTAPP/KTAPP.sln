@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KT.API", "KTAPP\KT.API.csproj", "{5467E70F-74D0-4E51-9D05-8D6762B12581}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KT.Service", "KT.Service\KT.Service.csproj", "{4B0E85BB-D933-4EB3-BB26-80E5C02BB914}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KT.DAL", "KT.DAL\KT.DAL.csproj", "{AB827F43-DA33-4F27-ADF7-228811C61C9F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5467E70F-74D0-4E51-9D05-8D6762B12581}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5467E70F-74D0-4E51-9D05-8D6762B12581}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5467E70F-74D0-4E51-9D05-8D6762B12581}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5467E70F-74D0-4E51-9D05-8D6762B12581}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B0E85BB-D933-4EB3-BB26-80E5C02BB914}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B0E85BB-D933-4EB3-BB26-80E5C02BB914}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B0E85BB-D933-4EB3-BB26-80E5C02BB914}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B0E85BB-D933-4EB3-BB26-80E5C02BB914}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB827F43-DA33-4F27-ADF7-228811C61C9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB827F43-DA33-4F27-ADF7-228811C61C9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB827F43-DA33-4F27-ADF7-228811C61C9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB827F43-DA33-4F27-ADF7-228811C61C9F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {49305717-C24E-4FBF-9BBD-AABB525AF224}
+	EndGlobalSection
+EndGlobal
